@@ -1,0 +1,1 @@
+This is Virus Remote Delete Files, this is only a beta version for now. For now it only works on the localhost. But you can easily make it work all over the world.
